@@ -98,7 +98,7 @@ All Super Saiyan forms now grant their *entire* bonus to both Ki weapons and non
 |Tweaks disabled|380%|350%|41|
 |Tweaks enabled|100%|50%|22|
 
--
+---
 
 ## Dragon Ball Calamity Add-on support
 
