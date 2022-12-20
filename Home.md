@@ -18,16 +18,13 @@ This addition ensures the legendary trait remains viable compared to the much st
 ## What is changed
 This mod is comprised of 'modules' which, while intended to all work together, can be toggled on or off based on your preferences. Here below are the listed modules:
 
-### Super Saiyan Transformation Tweaks
-This module changes the Damage, Speed, and Defense bonuses of all Super Saiyan forms to ensure they remain balanced, and fair and do not trivialize the difficulty of your playthrough. 
+## Accessory Tweaks
+Some accessories have had their Ki Damage bonuses lowered or outright removed. This is to address the power bloat of the Ki Class which obtains far too many and far too generous bonuses to damages on accessories that would otherwise be niche and support-oriented.
 
 ### Beam Weapon Rework
 This module reworks beams to all have a charge time of 3 seconds regardless of how many 'charges' the beam weapon normally has. So a weapon with 4 charges and 12 charges will all take 3 seconds to fully charge up. More charges still equate to a stronger beam attack. This module also rebalances beam damage so that they do not trivialize combat.
-
-### Longer Transformation Times
-This module adds a small, but meaningful gameplay change to how one enters a Super Saiyan form. All Saiyan Forms except Kaio-ken (And Ultra Instinct/Ultra Ego if using Dragon Ball Calamity Add-on) now require you to hold the transform button for 2 seconds to enter. Once in a Super Saiyan form you can freely step up or down from one form to another instantly.
-
-This change ensures that losing your Saiyan form in the middle of a fight feels sufficiently punishing as you must stop to re-enter the form. Keep a good eye on your Ki and you will never suffer this penalty!
+### [Super Saiyan Transformation Tweaks](https://github.com/yoshisman8/DBTBalance/wiki/Super-Saiyan-Transformation-Tweaks)
+This module changes the Damage, Speed, and Defense bonuses of all Super Saiyan forms to ensure they remain balanced, and fair and do not trivialize the difficulty of your playthrough. 
 
 ### Ki Rework
 This module is the biggest change to the base mod. It consists of 2 simple changes which should greatly alter how you play and approach Ki and Ki management:
@@ -36,6 +33,12 @@ This module is the biggest change to the base mod. It consists of 2 simple chang
 2. Passive Ki Regeneration is now instead turned into Active Ki Charge Rate (The rate at which you regain Ki when you press the Charge button).
 
 This change exists to address a greater issue with Dragon Ball Terraria's Ki system and how 'passive' it becomes. **Note that while this module is toggleable, all other changes in this mod have been tailored around this massive change to the game.**
+
+### Longer Transformation Times
+This module adds a small, but meaningful gameplay change to how one enters a Super Saiyan form. All Saiyan Forms except Kaio-ken (And Ultra Instinct/Ultra Ego if using Dragon Ball Calamity Add-on) now require you to hold the transform button for 2 seconds to enter. Once in a Super Saiyan form you can freely step up or down from one form to another instantly.
+
+This change ensures that losing your Saiyan form in the middle of a fight feels sufficiently punishing as you must stop to re-enter the form. Keep a good eye on your Ki and you will never suffer this penalty!
+
 
 ## Non-toggleable changes
 The following changes are not toggleable as they are deemed bug fixes rather than tweaks:
