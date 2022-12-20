@@ -1,10 +1,10 @@
 # Super Saiyan Transformation Tweaks
 The following are all of the changes made to the Super Saiyan forms when you have the Super Saiyan Transformation Tweaks module enabled:
 
-## Global Changes
+### Global Changes
 All Super Saiyan forms now grant their *entire* bonus to both Ki weapons and non-ki weapons. Rather than non-ki weapons only receiving half the bonus from Super Saiyan forms.
 
-
+## Super Saiyan Forms Changed
 ### ![img](https://static.wikia.nocookie.net/dbtmod_gamepedia_en/images/2/27/SSJ1Buff.png/revision/latest?cb=20190403194213) Super Saiyan 1
 
 |Version|Damage|Speed|Defense|
