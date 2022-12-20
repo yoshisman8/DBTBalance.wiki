@@ -18,7 +18,7 @@ This addition ensures the legendary trait remains viable compared to the much st
 ## What is changed
 This mod is comprised of 'modules' which, while intended to all work together, can be toggled on or off based on your preferences. Here below are the listed modules:
 
-## Accessory Tweaks
+### Accessory Tweaks
 Some accessories have had their Ki Damage bonuses lowered or outright removed. This is to address the power bloat of the Ki Class which obtains far too many and far too generous bonuses to damages on accessories that would otherwise be niche and support-oriented.
 
 ### Beam Weapon Rework
