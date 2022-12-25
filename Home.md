@@ -10,9 +10,17 @@ Welcome to the Dragon Ball Terraria rebalance mod. This mod has a simple goal to
 ### Have Questions or Feedback? [Join the discord community](https://discord.gg/terrariaballsuper) and contact me (@Vyklade#0001).
 
 ## New Content
-This mod adds one piece of new content in the form of Legendary Super Saiyan 4 as a new post-Moon-Lord transformation for Saiyans with the legendary trait.
+This mod adds one piece of new content in the form of Legendary Super Saiyan 4 as a new post-Moon-Lord transformation for Saiyans with the legendary trait. 
 This addition ensures the legendary trait remains viable compared to the much stronger Super Saiyan Blue and Super Saiyan Rose.
 
+
+### Obtaining LSSJ4
+You must defeat Moon Lord while having LSSJ3 fully mastered. 
+
+### Entering LSSJ4 form
+This form lacks its own button in the transformation menu, instead, you enter it by pressing the transform while in LSSJ3. 
+
+> Note: There is a short 1.2sec cooldown after you enter LSSJ3 that prevents you from entering LSSJ4. This is to prevent a bug where the user would skip through LSSJ3 entirely even when they do not wish to.
 
 
 ## What is changed
