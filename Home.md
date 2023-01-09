@@ -15,13 +15,7 @@ This addition ensures the legendary trait remains viable compared to the much st
 
 
 ### Obtaining LSSJ4
-You must defeat Moon Lord while having LSSJ3 fully mastered. 
-
-### Entering LSSJ4 form
-This form lacks its own button in the transformation menu, instead, you enter it by pressing the transform while in LSSJ3. 
-
-> Note: There is a short 1.2sec cooldown after you enter LSSJ3 that prevents you from entering LSSJ4. This is to prevent a bug where the user would skip through LSSJ3 entirely even when they do not wish to.
-
+You must defeat Moon Lord while having LSSJ3 fully mastered, just like how you unlock SSJB and SSJR.
 
 ## What is changed
 This mod is comprised of 'modules' which, while intended to all work together, can be toggled on or off based on your preferences. Here below are the listed modules:
@@ -29,8 +23,14 @@ This mod is comprised of 'modules' which, while intended to all work together, c
 ### Accessory Tweaks
 Some accessories have had their Ki Damage bonuses lowered or outright removed. This is to address the power bloat of the Ki Class which obtains far too many and far too generous bonuses to damages on accessories that would otherwise be niche and support-oriented.
 
+### Armor Defense Crunch
+Ki Class armor pieces have had their defense bonuses reduced by 30%. The *reason* for this change is that Saiyan Forms provide very generous defense bonuses when the Super Saiyan Transformation Tweaks are enabled. 
+
+**IF YOU DO NOT HAVE THE SUPER SAIYAN TRANSFORMATION TWEAKS ENABLED, YOU MAY WANT TO DISABLE THIS TWEAK AS WELL!**
+
 ### Beam Weapon Rework
 This module reworks beams to all have a charge time of 3 seconds regardless of how many 'charges' the beam weapon normally has. So a weapon with 4 charges and 12 charges will all take 3 seconds to fully charge up. More charges still equate to a stronger beam attack. This module also rebalances beam damage so that they do not trivialize combat.
+
 ### [Super Saiyan Transformation Tweaks](https://github.com/yoshisman8/DBTBalance/wiki/Super-Saiyan-Transformation-Tweaks)
 This module changes the Damage, Speed, and Defense bonuses of all Super Saiyan forms to ensure they remain balanced, and fair and do not trivialize the difficulty of your playthrough. 
 
