@@ -93,12 +93,13 @@ Legendary Super Saiyan now has a -10% speed *penalty* across all forms in exchan
 |Version|Damage|Speed|Defense|
 |:--|:--:|:--:|:--:|
 |Old|375%|375%|42|
-|New|60%|15%|30|
+|New|70%|15%|30|
 
 ### ![img](https://static.wikia.nocookie.net/dbtmod_gamepedia_en/images/4/40/SSJRBuff.png/revision/latest?cb=20220709150607) Super Saiyan Rosé
 > If you do not have Dragon Ball Calamity Add-On. Rosé is your Damage-dealer final Saiyan form. Sacrificing Speed and Defense for higher damage output.
 
 > If you *DO* have Dragon Ball Calamity Add-On. Rosé strikes a balance between Power and Dodge chance. Sacrificing Defense and Speed.
+
 |Version|Damage|Speed|Defense|Dodge chance|
 |:--|:--:|:--:|:--:|:--:|
 |Old|400%|300%|39|-|
@@ -137,4 +138,4 @@ Legendary Super Saiyan now has a -10% speed *penalty* across all forms in exchan
 |Version|Minimum Damage|Maximum Damage|Speed|Defense|
 |:--|:--:|:--:|:--:|:--:|
 |Old|400%|500%|300%|30|
-|New|100%|150%|10%|10|
+|New|85%|150%|10%|10|
